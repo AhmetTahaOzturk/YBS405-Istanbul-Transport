@@ -1,0 +1,14 @@
+Raw rows read: 18,508,006
+Rows dropped in cleaning: 1
+Months: 2024-03, 2024-07
+Days used: 32 (2024-03-01 .. 2024-07-11); partial days dropped: 2024-03-22, 2024-07-12
+Total validations (passengers): 219,911,047
+
+Weekday peak hours: 08:00 (679,998/day), 17:00 (673,981/day), 18:00 (670,405/day)
+Weekend peak hours: 17:00 (445,238/day), 18:00 (426,189/day), 16:00 (418,269/day)
+Avg daily validations by weekday: Mon 7,410,999, Tue 7,387,806, Wed 7,250,685, Thu 7,399,406, Fri 7,603,182, Sat 5,958,713, Sun 4,604,746
+Weekend vs weekday average: -28.7%
+Mode share: Road (bus etc.) 54.0%, Rail 43.5%, Marine 2.5%
+Top 10 lines: 34 (21,510,009), MARMARAY (18,954,933), M2 (14,351,077), T1 (10,469,895), M1 (10,462,726), M4 (9,714,040), M5 (9,141,897), M7 (6,970,592), T4 (5,723,610), 34A (4,144,221)
+Top districts: BAKIRKOY (68,808,235), FATIH (21,184,338), USKUDAR (11,813,949), SISLI (10,574,751), KADIKOY (10,316,525)
+Monthly avg per day: 2024-03: weekday 7,875,746, weekend 5,419,789; 2024-07: weekday 6,613,446, weekend 4,867,551

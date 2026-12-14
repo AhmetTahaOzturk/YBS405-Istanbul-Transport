@@ -1,6 +1,6 @@
 # Project Report – Public Transport Usage Patterns in Istanbul
 
-**Data:** İBB Hourly Public Transport Data Set, March 2024 (1–21 Mar) and July 2024 (1–11 Jul): 18.5 M raw rows, 219.9 M validations over 32 full days. **Tools:** Python (pandas, matplotlib), Power BI, GitHub.
+**Data:** İBB Hourly Public Transport Data Set, March 2024 (1–21 Mar) and July 2024 (1–11 Jul): 18.5 M raw rows, 219.9 M validations over 32 full days. **Tools:** Python (pandas, matplotlib), GitHub.
 
 ## Key findings
 1. **Two commuter peaks on weekdays.** Weekday ridership peaks at 08:00 (~680 k validations/day) and 17:00–18:00 (~674 k / 670 k). Weekends have one broad afternoon peak (17:00, ~445 k) and no morning rush. (charts/01)
@@ -17,4 +17,3 @@
 
 ## Links (fill in)
 - GitHub repository: <add link>
-- Power BI public view: <add link>
